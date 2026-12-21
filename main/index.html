@@ -1,47 +1,83 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <meta charset="UTF-8">
-        <title>BESOHOOD</title>
-        <link rel="stylesheet" href="index.css">  
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">  
-    </head>
-    <body>
-        <div class = "header">
-            <h1>BESOHOOD</h1>
-                <button onclick="document.getElementById('menue').toggleAttribute('hidden')">&#9776;</button>
-            <nav id="menue" hidden>
-                <a href="#">Impresum</a>
-                <a href="#">Kontakt</a>
-            </nav>
-            <img src="Bild.png" alt="">
-        </div>
-        <h2><strong>5 Orten in der Schweiz:</strong></h2>
-        
-        <article class="karte" id="solothurn">
-<p>Olten · Solothurn</p>
-<h3>Alte Holzbrücke</h3>
-<p>
-        Spaziere über die gedeckte Holzbrücke in die Altstadt.
-        Vom Aareufer aus siehst du die Brücke in ihrer ganzen Länge.
-</p>
-</article>
- 
-<article class="karte" id="bern">
-<p>Herzogenbuchsee · Bern</p>
-<h3>Pfarrkirche Herz Jesu</h3>
-<p>
-        Halte beim Spaziergang durch Herzogenbuchsee Ausschau
-        nach dem schlanken Glockenturm. Hoch über den Bäumen
-        siehst du seine grosse Uhr.
-</p>
-</article>
 
+<head>
+    <meta charset="UTF-8">
+    <title>BESOHOOD</title>
+    <link rel="stylesheet" href="index.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <div class="header">
+        <h1><strong>BESO-HOOD</strong></h1>
+        <button onclick="document.getElementById('menue').toggleAttribute('hidden')">&#9776;</button>
+        <nav id="menue" hidden>
+            <a href="#">Impresum</a>
+            <a href="#">Kontakt</a>
+        </nav>
+        <img src="Bild.png" alt="">
+    </div>
+    <h2><strong>Underrated Orte in der Schweiz:</strong></h2>
+
+    <div class="pictures">
+        <a href="#">
+    <article class="karte" id="solothurn">
+        <p>Olten · Solothurn</p>
+        <h3>Alte Holzbrücke</h3>
+        <p>
+            Spaziere über die gedeckte Holzbrücke in die Altstadt.
+            Vom Aareufer aus siehst du die Brücke in ihrer ganzen Länge.
+        </p>
+    </article>
+        </a>
+    </div>
+
+    <div class="pictures">
+        <a href="#">
+    <article class="karte" id="herzogenbuchsee">
+        <p>Herzogenbuchsee · Bern</p>
+        <h3>Pfarrkirche Herz Jesu</h3>
+        <p>
+            Halte beim Spaziergang durch Herzogenbuchsee Ausschau
+            nach dem schlanken Glockenturm. Hoch über den Bäumen
+            siehst du seine grosse Uhr.
+        </p>
+    </article>
+    </a>
+    </div>
+
+    <div class="picture">
+        <a href="#">
         <article class="karte" id="aeschi">
             <p>Äschi · Solothurn</p>
             <h3>Burgäschisee</h3>
-            <p> </p>
-
+            <p>Der Burgäschisee lädt mit seiner wunderschönen Natur zum Schwimmen, Entspannen und Geniessen ein.</p>
         </article>
-    </body>
+        </a>
+    </div>
+
+    <div class="pictures">
+        <a href="#">
+        <article class="karte" id="interlaken">
+            <p>Interlaken · Bern</p>
+            <h3>Harder Kulm</h3>
+            <p>Geniesse vom Harder Kulm einen atemberaubenden Ausblick auf Interlaken, den Thuner- und Brienzersee sowie
+                die Schweizer Alpen.</p>
+        </article>
+        </a>
+    </div>
+
+    <div class="pictures">
+        <a href="#">
+            <article class="karte" id="hauptstadtbern">
+                <p>Bern · Bern</p>
+                <h3>Rosengarten</h3>
+                <p>Geniesse zwischen farbenfrohen Rosen einen wunderschönen Panoramablick über die Berner Altstadt und die
+                    Aare.</p>
+            </article>
+        </a>
+    </div>
+</body>
+
 </html>
