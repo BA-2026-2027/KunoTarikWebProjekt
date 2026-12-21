@@ -9,14 +9,39 @@
     <body>
         <div class = "header">
             <h1>BESOHOOD</h1>
-                <button>&#9776;</button>
-            <nav>
-                <ul>
-                    <li><a href="">Impresum</a></li>
-                </ul>
+                <button onclick="document.getElementById('menue').toggleAttribute('hidden')">&#9776;</button>
+            <nav id="menue" hidden>
+                <a href="#">Impresum</a>
+                <a href="#">Kontakt</a>
             </nav>
-            <img src="" alt="">
+            <img src="Bild.png" alt="">
         </div>
-        <h2>Top 5 Orte in Kanton Solothurn und Kanton Bern</h2>
+        <h2><strong>5 Orten in der Schweiz:</strong></h2>
+        
+        <article class="karte" id="solothurn">
+<p>Olten · Solothurn</p>
+<h3>Alte Holzbrücke</h3>
+<p>
+        Spaziere über die gedeckte Holzbrücke in die Altstadt.
+        Vom Aareufer aus siehst du die Brücke in ihrer ganzen Länge.
+</p>
+</article>
+ 
+<article class="karte" id="bern">
+<p>Herzogenbuchsee · Bern</p>
+<h3>Pfarrkirche Herz Jesu</h3>
+<p>
+        Halte beim Spaziergang durch Herzogenbuchsee Ausschau
+        nach dem schlanken Glockenturm. Hoch über den Bäumen
+        siehst du seine grosse Uhr.
+</p>
+</article>
+
+        <article class="karte" id="aeschi">
+            <p>Äschi · Solothurn</p>
+            <h3>Burgäschisee</h3>
+            <p> </p>
+
+        </article>
     </body>
 </html>
