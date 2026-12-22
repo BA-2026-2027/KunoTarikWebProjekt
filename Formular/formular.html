@@ -1,20 +1,24 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <link rel="stylesheet" href="formular.css">
+        <link rel="stylesheet" href="formular.css"><!--Verknüpfung zu css Datei von formular-->
         <meta charset="UTF-8">
+        <title>Kontaktformular</title> <!--Hier sind die Metadaten-->
     </head>
     <body>
 
     <div class="header">
         <h1><strong>BESO-HOOD</strong></h1>
-        <button onclick="document.getElementById('menue').toggleAttribute('hidden')">
+        <button onclick="document.getElementById('menue').toggleAttribute('hidden')"><!--Eine Zeile javascript damit das Hamburgerzeichen sich bei der Navigation öffnen lässt.-->
             &#9776;
         </button>
         <nav id="menue" hidden>
-            <a href="#">Impresum</a>
+            <a href="/main/Impressum/impressum.html">Impresum</a><!--verlinkung von html dateien-->
+            <a href="/main/index.html">Startseite</a>
         </nav>
-        <img src="Bild.png" alt="">
+        <a href="/main/index.html"> <!--Ein Link damit, wenn man auf das logo drückt zurück auf die Startseite kommt.-->
+        <img src="/images/Bild.png" alt="">
+        </a>
     </div>
 
     <main>
@@ -24,7 +28,7 @@
             
             <label for="nname">Nachname:</label><br />
             <input type="text" id="nname" name="nname" placeholder="Mustermann"><br />
-            
+                                                                        <!--label und Input für die textfelder beim Formular-->
             <label for="gdatum">Geburtdatum:</label><br />
             <input type="text" id="gdatum" name="gdatum" placeholder="14.03.2011"><br />
             
@@ -34,13 +38,13 @@
             <label for="anliegen">was ist ihr anliegen?</label><br />
            <textarea id="anliegen" name="anliegen" rows="5" placeholder="z.B. eine Frage"></textarea>
 
-            <button class="absenden" type="submit">Absenden</button>
+            <button class="absenden" type="submit">Absenden</button><!--Button für absenden von Daten.-->
         </form>
     </main>
    
     <footer>   
     <div class="autoren">
-        <p>Autor: Tarik Bileski</p>
+        <p>Autor: Tarik Bileski</p><!--Autoren-->
         <p>Autor: Kuno Mohr</p>
     </div>
 
