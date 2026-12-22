@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="formular.css">
+        <meta charset="UTF-8">
+    </head>
+    <body>
+
+    <div class="header">
+        <h1><strong>BESO-HOOD</strong></h1>
+        <button onclick="document.getElementById('menue').toggleAttribute('hidden')">
+            &#9776;
+        </button>
+        <nav id="menue" hidden>
+            <a href="#">Impresum</a>
+        </nav>
+        <img src="Bild.png" alt="">
+    </div>
+
+    <main>
+        <form>
+            <label for="vname">Vorname:</label><br />
+            <input type="text" id="vname" name="vname" placeholder="Max"><br />
+            
+            <label for="nname">Nachname:</label><br />
+            <input type="text" id="nname" name="nname" placeholder="Mustermann"><br />
+            
+            <label for="gdatum">Geburtdatum:</label><br />
+            <input type="text" id="gdatum" name="gdatum" placeholder="14.03.2011"><br />
+            
+            <label for="telnummer">Telefonnummer</label><br />
+            <input type="text" id="telnummer" name="telefonnummer" placeholder="+410773849282"><br />
+
+            <label for="anliegen">was ist ihr anliegen?</label><br />
+           <textarea id="anliegen" name="anliegen" rows="5" placeholder="z.B. eine Frage"></textarea>
+
+            <button class="absenden" type="submit">Absenden</button>
+        </form>
+    </main>
+   
+    <footer>   
+    <div class="autoren">
+        <p>Autor: Tarik Bileski</p>
+        <p>Autor: Kuno Mohr</p>
+    </div>
+
+    <p>© 2026 BESO-HOOD. All rights reserved. All images on this website are either owned by us or used with permission.</p>
+
+    </footer>
+
+    </body>
+</html>
