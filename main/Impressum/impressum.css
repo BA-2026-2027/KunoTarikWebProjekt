@@ -15,6 +15,15 @@ footer h3 {
     font-size: 16px;
 }
 
+.impressum-logo {
+    width: 180px;
+    max-width: 80%;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+}
+
 footer p {
     font-size: 14px;
     color: #cccccc;
