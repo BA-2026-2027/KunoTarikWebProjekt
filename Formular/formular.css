@@ -1,3 +1,180 @@
+@media screen and (max-width: 601px) {
+    
+.header {
+    background-color: blue;
+    position: relative;
+    width: 100%;
+    height: 100px;
+    display: flex;  /*css code für header*/
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.header h1{
+    color: white;
+    font-size: 20px;/* css code für überschrift im header*/
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+
+}
+
+.header button{
+   background-color: blue;
+    color: white;
+    border: none;
+    font-size: 40px;
+    position: absolute;/* css code für den hamburger zeichen im header*/
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;/* css code für das ganz webfenster */
+    align-items: stretch;
+    background: rgb(209, 208, 208);
+    font-family: Arial, sans-serif;
+}
+
+body h2{
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    margin: 0 auto;
+    font-size: 20px;/* css code für alle h2 im body */
+    margin-top: 5px;
+}
+
+.header nav{
+    position: fixed;
+    right: 10px;
+    top: 80px;/* css code für das kleine fenster beim anklicken vom hamburger zeichen */
+    background-color: white;
+    width: 150px;
+    border-radius: 5px;
+    z-index: 5;
+}
+
+.header nav a{
+    display: block;
+    color: black;/* css code für den link beim nav */
+    text-decoration: none;
+    padding: 15px;
+}
+
+
+.header nav a:active{
+    background-color: white; 
+}
+
+.header img {
+    width: 55px;
+    height: 55px;
+    position: absolute;/* css code für das logo im header */
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+ 
+form button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #6246ea;
+    color: white;/* css code für den absend button */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+form {
+    background-color: white;
+    padding: 35px;
+    border-radius: 20px;/* css code für das viereck */
+    width: 600px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    box-sizing: border-box;
+}
+
+input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;/* css code für die eingabe */
+    margin: 8px 0 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.absenden {
+    width: 100%;
+    padding: 12px;
+    background-color: #6246ea;
+    color: white;
+    border: none;/* css code für den Button unten der die klasse absenden hat. */
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+main {
+    flex: 1 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+main form {
+    width: 100%;
+    max-width: 800px;
+    min-height: 650px;
+    padding: 40px;
+    margin: 0;
+    box-sizing: border-box;
+    zoom: 2;
+}
+
+textarea {
+    width: 100%;
+    padding: 18px;
+    margin: 12px 0 25px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 22px;/* css code für den kasten unten bei anliegen */
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+footer{
+    background-color: blue;
+    height: 250px;
+    margin: -8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+.autoren{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    color: white;
+}
+
+footer p{
+    color: white;
+}
+}
+
 .header {
     background-color: blue;
     position: relative;

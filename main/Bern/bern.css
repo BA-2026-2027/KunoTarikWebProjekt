@@ -1,4 +1,7 @@
-body {
+
+    
+@media screen and (max-width: 601px) {
+body {/*css code für ganzer webseite hintergrund*/
     font-family: Arial, sans-serif;
     margin: 0;
     background-color: rgb(195, 193, 193);
@@ -36,7 +39,7 @@ a {
     color: darkblue;
 }
 
-.header {
+.header {                       /*css code für header hintergrund*/
     background-color: blue;
     position: relative;
     height: 65px;
@@ -57,7 +60,7 @@ a {
     background: none;
     border: none;
     color: white;
-    font-size: 25px;
+    font-size: 40px;
     cursor: pointer;
 }
 
@@ -85,7 +88,7 @@ a {
 .header img {
     width: 55px;
     height: 55px;
-    position: absolute;
+    position: absolute;         /*Logo im header css code*/
     left: 10px;
     top: 50%;
     transform: translateY(-50%);
@@ -113,6 +116,126 @@ footer a:hover {
     text-decoration: underline;
 }
 
-#menue {
+#menue {            /*css code für auswahl box beim nav*/
+    background-color: white;
+}
+}
+
+body { /*css code für ganzer webseite hintergrund*/
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: rgb(195, 193, 193);
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-size: 22px;
+    margin-top: 30px;
+}
+
+main img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+a {
+    color: darkblue;
+}
+
+.header {                       /*css code für header hintergrund*/
+    background-color: blue;
+    position: relative;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header h1 {
+    color: white;
+    font-size: 24px;
+    margin: 0;
+}
+
+.header button {
+    position: absolute;
+    right: 15px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+.header nav {
+    position: fixed;
+    right: 10px;
+    top: 80px;
+    background-color: white;
+    width: 150px;
+    border-radius: 5px;
+    z-index: 5;
+}
+
+.header nav a {
+    display: block;
+    color: black;
+    text-decoration: none;
+    padding: 15px;
+}
+
+.header nav a:active {
+    background-color: white;
+}
+
+.header img {
+    width: 55px;
+    height: 55px;
+    position: absolute;         /*Logo im header css code*/
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+footer {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 14px;
+    margin: 5px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+#menue {            /*css code für auswahl box beim nav*/
     background-color: white;
 }

@@ -1,24 +1,25 @@
+@media screen and (max-width: 601px) {
+    
+body{
+    background-color: blue;
+}
+
 footer {
-    background-color: rgb(195, 193, 193);
     color: white;
     text-align: center;
     padding: 30px;
     margin-top: 50px;
-    color: black;
 }
-
-
+ 
 footer h2 {
     font-size: 22px;
     margin-bottom: 20px;
-    color: black;
 }
-
+ 
 footer h3 {
     font-size: 16px;
-    color: black;
 }
-
+ 
 .impressum-logo {
     width: 180px;
     max-width: 80%;
@@ -26,75 +27,89 @@ footer h3 {
     display: block;
     margin: 0 auto 15px;
     border-radius: 50%;
-    color: black;
-}
 
+}
+ 
 footer p {
     font-size: 14px;
     color: #cccccc;
     line-height: 1.5;
-    color: black;
+
 }
+ 
 .address {
     font-style: italic;
     margin-bottom: 10px;
-    color: black;
-}
 
-.header {
-    background-color: blue;
+}
+ 
+nav{
     position: relative;
-    height: 65px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-top: -8px;
+    top: 100px;
+    display: inline-block;
 }
 
-.header h1 {
+nav ul li{
     color: white;
-    font-size: 24px;
-    margin: 0;
 }
 
-.header button {
-    position: absolute;
-    right: 15px;
-    background: none;
-    border: none;
+nav ul li a{
     color: white;
-    font-size: 25px;
-    cursor: pointer;
+}
 }
 
-.header nav {
-    position: fixed;
-    right: 10px;
-    top: 80px;
-    background-color: white;
-    width: 150px;
-    border-radius: 5px;
-    z-index: 5;
-}
 
-.header nav a {
+footer {
+    color: white;
+    text-align: center;
+    margin-top: 64px;
+
+}
+ 
+footer h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+
+}
+ 
+footer h3 {
+    font-size: 16px;
+
+}
+ 
+.impressum-logo {
+    width: 180px;
+    max-width: 80%;
+    height: auto;
     display: block;
-    color: black;
-    text-decoration: none;
-    padding: 15px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+
+}
+ 
+footer p {
+    font-size: 14px;
+    color: #cccccc;
+    line-height: 1.5;
+
+}
+ 
+.address {
+    font-style: italic;
+    margin-bottom: 10px;
+
+}
+ 
+nav{
+    position: relative;
+    top: 100px;
+    display: inline-block;
 }
 
-.header nav a:active {
-    background-color: white;
+nav ul li{
+    color: white;
 }
 
-.header img {
-    width: 55px;
-    height: 55px;
-    position: absolute;
-    left: 10px;
-    top: 50%;
-    transform: translateY(-50%);
-    color: blue;
+nav ul li a{
+    color: white;
 }
-
